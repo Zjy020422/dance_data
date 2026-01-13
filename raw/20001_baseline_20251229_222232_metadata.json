@@ -1,0 +1,18 @@
+{
+  "subject_id": "20001",
+  "session_type": "baseline",
+  "timestamp": "20251229_222232",
+  "video_path": "data/raw/videos/20001_baseline_20251229_222232.mp4",
+  "imu_path": "data/raw/imu/20001_baseline_20251229_222232_imu.json",
+  "pose_path": "data/raw/pose/20001_baseline_20251229_222232_pose.json",
+  "video_fps": 15,
+  "video_resolution": [
+    1920,
+    1080
+  ],
+  "with_imu": true,
+  "with_pose": true,
+  "with_video": true,
+  "platform": "macOS",
+  "duration": 496.451877117157
+}
